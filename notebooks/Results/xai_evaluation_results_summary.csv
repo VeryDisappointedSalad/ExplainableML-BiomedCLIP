@@ -1,0 +1,13 @@
+,,insertion_auc,insertion_auc,deletion_auc,deletion_auc,aid,aid
+,,mean,std,mean,std,mean,std
+method,model_type,,,,,,
+AttentionRollout,Base,0.7912,0.1962,0.5038,0.2687,0.2821,0.3348
+AttentionRollout,FineTuned,0.8492,0.1838,0.4208,0.2413,0.4164,0.2931
+Chefer,Base,0.8543,0.1918,0.397,0.2285,0.4465,0.2788
+Chefer,FineTuned,0.8666,0.1905,0.321,0.2293,0.5336,0.2877
+FIxLIP,Base,0.8277,0.1891,0.4694,0.2633,0.352,0.2882
+FIxLIP,FineTuned,0.8697,0.1975,0.3665,0.2537,0.4961,0.2885
+GradientRollout,Base,0.8344,0.1982,0.4423,0.2411,0.383,0.2901
+GradientRollout,FineTuned,0.8481,0.1932,0.3782,0.2294,0.4592,0.2829
+IG,Base,0.6546,0.2347,0.2343,0.3215,0.4119,0.2798
+IG,FineTuned,0.7057,0.2399,0.2328,0.3205,0.4645,0.3108

@@ -1,0 +1,33 @@
+[project]
+name = "biomedclip-xai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "captum>=0.7.0",
+    "clip",
+    "datasets>=4.4.2",
+    "ftfy>=6.3.1",
+    "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "open-clip-torch>=3.2.0",
+    "opencv-python>=4.12.0.88",
+    "overrides>=7.7.0",
+    "protobuf>=6.33.3",
+    "pytorch-lightning>=2.6.0",
+    "regex>=2025.11.3",
+    "scikit-image>=0.26.0",
+    "seaborn>=0.13.2",
+    "sentencepiece==0.2.0",
+    "shapiq==1.3.0",
+    "torch>=2.5.0",
+    "torchvision>=0.24.1",
+    "tqdm>=4.67.1",
+    "transformers==4.51.3",
+    "wandb>=0.23.1",
+]
+
+[tool.uv.sources]
+clip = { git = "https://github.com/openai/clip.git" }
